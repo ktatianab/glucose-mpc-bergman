@@ -66,6 +66,9 @@ dI/dt = -p4·(I - Ib) + u(t)
 - Meal disturbance D = 2.0 applied between t = 60 and t = 120 min
 - Simulation time: 300 min
 
+- <img width="1095" height="827" alt="image" src="https://github.com/user-attachments/assets/d0e71abb-6a35-4c47-b56c-6ec48d09b824" />
+
+
 ### Scenario 2 – Hypoglycemia
 - Initial condition: G₀ = 60 mg/dL (below safe limit of 70 mg/dL)
 - Reference: Gref = 100 mg/dL
