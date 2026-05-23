@@ -1,5 +1,5 @@
 # Artificial Pancreas – Blood Glucose Regulation via MPC
-
+ 
 > **Part 3 of 3** of the Artificial Pancreas project.
 > Parts 1 & 2 (system identification with Neural Networks and ANFIS) are available at
 > [glucose-prediction-bergman-model](https://github.com/ktatianab/glucose-prediction-bergman-model).
