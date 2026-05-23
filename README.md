@@ -74,6 +74,7 @@ dI/dt = -p4·(I - Ib) + u(t)
 - Reference: Gref = 100 mg/dL
 - No meal disturbance
 - The controller saturates at u = 0 (cannot administer glucagon); recovery is driven by the model's natural dynamics toward Gb = 80 mg/dL
+- <img width="1072" height="787" alt="image" src="https://github.com/user-attachments/assets/fe91683f-5d5b-405c-bca3-17c673bdcc19" />
 
 ---
 
