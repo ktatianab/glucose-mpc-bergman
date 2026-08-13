@@ -120,10 +120,4 @@ glucose-mpc-bergman/
 
 ---
 
-## Video
-
-A walkthrough of the code and results (≤ 5 min) is available at:
-**[YouTube – link]**
-
----
 
